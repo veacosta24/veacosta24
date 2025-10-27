@@ -71,6 +71,8 @@ Actualmente curso un **Bootcamp de Data Analytics**, donde estoy desarrollando h
 
 Mi objetivo es integrar mi experiencia en análisis funcional con la analítica de datos para potenciar la toma de decisiones estratégicas en entornos financieros y tecnológicos.  
 
+📚 Formación universitaria: Ingeniería en Sistemas de Información – Universidad Tecnológica Nacional (FRRe).  
+Restan 5 finales para la obtención del título.
 ---
 
 ### ⚙️ Tecnologías y herramientas
